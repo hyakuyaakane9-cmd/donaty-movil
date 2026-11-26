@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "540914366129",
+    "project_id": "donaty-af72f",
+    "storage_bucket": "donaty-af72f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:540914366129:android:0f27bfeb9f5bc0e6289490",
+        "android_client_info": {
+          "package_name": "com.example.donaty_movil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjlNHDSHtP2xKaJ2xWGO7aEc6vMsMV9z0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
